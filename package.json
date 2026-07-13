@@ -34,7 +34,7 @@
     "npm": ">=10"
   },
   "dependencies": {
-    "discord.js": "^14.19.3",
+    "discord.js": "^14.26.5",
     "dotenv": "^16.5.0",
     "zod": "^3.25.30"
   },
